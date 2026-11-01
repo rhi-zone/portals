@@ -1,5 +1,5 @@
 {
-  "name": "pith-docs",
+  "name": "portals-docs",
   "private": true,
   "scripts": {
     "dev": "vitepress dev",

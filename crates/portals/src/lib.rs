@@ -1,8 +1,8 @@
-//! # Pith
+//! # portals
 //!
 //! A standard library of interfaces for Rust.
 //!
-//! Pith provides capability-based interfaces that enable portability across
+//! portals provides capability-based interfaces that enable portability across
 //! platforms (native, WASM, embedded) while reducing decision fatigue in
 //! contested ecosystem domains.
 //!
@@ -62,9 +62,9 @@
 //!
 //! Creating portals wrappers for these would add friction without benefit.
 //!
-//! ## What Pith Is Not
+//! ## What portals Is Not
 //!
-//! Pith does not try to:
+//! portals does not try to:
 //! - **Wrap solved domains** - use serde, clap, regex directly
 //! - **Abstract stylistic choices** - error handling, parser combinators
 //! - **Replace the ecosystem** - we complement it, not compete

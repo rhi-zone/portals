@@ -2,7 +2,7 @@
 
 A standard library of interfaces for Rust.
 
-Pith provides capability-based interfaces that enable portability across platforms (native, WASM, embedded) while reducing decision fatigue in contested ecosystem domains.
+portals provides capability-based interfaces that enable portability across platforms (native, WASM, embedded) while reducing decision fatigue in contested ecosystem domains.
 
 ## Philosophy
 

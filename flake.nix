@@ -1,5 +1,5 @@
 {
-  description = "pith - Standard library interfaces";
+  description = "portals - Standard library interfaces";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";

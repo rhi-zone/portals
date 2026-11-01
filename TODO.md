@@ -72,7 +72,7 @@ Application-level interfaces to consider (beyond WASI):
 
 ## Future Considerations
 
-- **`spore-portals`**: Lua bindings (belongs in Spore, not here)
+- **`moonlet-portals`**: Lua bindings (belongs in moonlet, not here)
 
 Potential interface improvements to consider later:
 
